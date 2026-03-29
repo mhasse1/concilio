@@ -1,0 +1,12 @@
+# Compiled Java
+*.class
+
+# Eclipse IDE
+.metadata/
+*.log
+
+# OS
+.DS_Store
+
+# Claude Code
+.claude/
